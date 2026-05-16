@@ -1,6 +1,6 @@
-module go.elara.ws/translate
+module github.com/lure365/translate
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/pelletier/go-toml/v2 v2.0.6
